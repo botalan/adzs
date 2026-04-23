@@ -1,7 +1,7 @@
 <x-app-layout>
     <h1>Edit post</h1>
 
-    <form action="/posts/update" method="post">
+    <form action="{{ route('posts.update', $post->id) }}" method="post">
         @csrf
         @method('put')
 
@@ -12,5 +12,6 @@
         <textarea name="content" id="content"></textarea>
         <br>
         <input type="submit" value="Update">
+        
     </form>
 </x-app-layout>

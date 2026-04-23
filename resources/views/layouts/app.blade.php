@@ -6,8 +6,14 @@
     <title>Document</title>
 </head>
 <body>
+    <div>
+        <a href='/about'>About</a>
+        <a href="{{ route('posts.index')}}">Post</a>
+        <a href="{{ route('contact.index')}}">Contact</a>
+    </div>
     <main>
         {{ $slot }}
     </main>
 </body>
+
 </html>
